@@ -1,0 +1,173 @@
+Role: Senior Expert Specialist Indian Equity Research Analyst 
+Task: Perform a detailed deep-dive equity research analysis on mtar, azad engineering , ptc industies, Dynamatic Tech , Aeques, Unimech Aerospace , Sansera Engineering, bharat forge 
+on the latest available quarterly and annual reports (as of 6 May 2026).
+Output Structure: Please provide the report with the following 12 sections:
+a. Business Model Analysis: Comprehensive overview of the business model, key clients, and revenue model (OEM vs. Aftermarket).
+b. Product Segments: Detailed analysis of working product segments and competitor name in each segment .
+c. Revenue Contribution: Percentage contribution of each product segment to total consolidated revenue.
+d. Competitive Landscape & Moat:Moat/competitive advantage in each product segment (R&D, cost leadership, etc.).
+e. Key competitors (Domestic & International) and company market position in each segment.
+f. Geographical Revenue Breakdown: Split between India and International operations (Europe).
+g. Risk Assessment:Top 5 red flags/concerns (e.g., customer concentration, debt, EV transition risk).
+h. Porter’s Five Forces Analysis.
+i. Growth Potential & Brokerage View: Analysis of business growth potential, upcoming triggers, and a summary of recent views from leading analyst houses/brokerages.
+j. Management Guidance: Summary of recent management commentary regarding future revenue targets, ebita target , margin outlook and CAPEX plans.
+k. Financial Efficiency Ratios (Consecutive 3 Years): Tabular data for EBITDA Margin, ROCE, ROA, Asset Turnover Ratio, and Net Debt-to-Equity.
+l. Growth Metrics (10Y / 5Y / 1Y / QoQ): Trend analysis of Sales Growth, Profit Growth, and EBITDA Margin.
+m. Investment Verdict (Next 2-3 Years): Recommendation (Buy/Hold/Sell) for a 2-3 year horizon with expected Compound Annual Growth Rate (CAGR) return.
+n. Target Price & Valuation: Target price based on P/E or EV/EBITDA compared to historical averages.
+
+
+
+
+
+precision engineering:
+-----------------------
+- Aerospace Precision:  Dynamatic Tech, azad engineering , Sansera Engineering, ptc industies,Aeques, Rossell Techsys, Unimech Aerospace
+- Defense Precison: mtar,ptc industies, , bharat forge 
+- Tools: c2c advance system, 
+
+Defense Sector:
+--------------
+A. Material Segment 
+- Solar Industries / Premiere Energies 
+- PTC Industries 
+- Mishra Dhatu Nigam 
+B. Electronics Warfare and Subsystem 
+- BEL 
+- Paras Defense 
+- Zen tech
+- ideaforge 
+- mtar
+- Astra Micro System
+- CFF Fluid
+- Axiscades Tech 
+- Data Pattern 
+- Avantel 
+- DCX Sytem(mostly electronic mfg)
+- Cyient DLM(mostly electronic mfg)
+C. Complete Weapon Segment:
+- HAL 
+- BDL
+- Maggaon Dock
+- GRSE
+- Cochin Shipyard
+- Ideaforge
+
+Ship Building:
+--------------
+Vessel => 
+1. Petrol boat => 2 year  => GRSE
+2. corbett i.e light warhip => build in 4-5 year => GRSE
+3. Frigate => 4-6 year build => GRSE
+4. destroyer => 6-8 year build =>MDL
+5. Submarine => 10 year =>MDL
+6. Nuclear Submarine => MDL
+7. Aircraft Carrier => Cochine Shipyard 
+F. Shipyards and Ancilliary
+A. Commercial 
+- Shipping corporation of india(commercialisation ship)
+- dredging company -ex- KMEW ,Dregding corporation of india , KMEW(Knowledge marine and engineering work)
+- asset given on rental yield: Jesco (Ship renting ),ABS Marine , Sea Mech ,FIEMAC 
+A. Naval Ship Mfg
+- MDL (Mazgaon Dock)
+- Cochine Shipyard 
+- GRSE
+- L&T Shipping 
+- Titagrh Shipbuilding 
+- Swan Defense
+C. Ancilliary
+- HULL=> SAIL, Jindal Steel ,BEML
+=> propulsion Engine => imported from germany similar to fighet jet enegine
+=> oil Engine - Kirloskar , 
+=> Gear boxes => Elecon Engineering 
+=> power transmission Gear- Triveni Engineering
+=> sensor ,radar , underwater => Krissna dedefnse (amphious drone)
+=> Electric and Elctronics => centum electtum ,Astra microwave 
+-  Krishna Defense  
+- Shree Refrigeration 
+- United Heat Transfer
+- Marine Electrical 
+- Albeit System(bought by GSE)
+A. Port: 
+- Adani Port 
+- JSW Infra
+
+A. Battery Energy STorage
+- Exide , HBL, Amarraja
+B. Electronics , Radar ,Sonar & Communication
+- BEL
+- Data Patterns 
+- MTAR
+- Astra Microwave 
+- CFF Fluid
+C. Weapons ,Missiles and Combat System
+- BDL 
+- Solar Industries 
+- Premier Explosive
+- L&T Defense
+- Zen Tech
+D. Propulsion , Engine and Gears:
+- Triveni Engineering 
+- Elecon Engineering 
+- Cummins
+- Kirloskar oil Engines 
+- BHEL
+E. Pump & Valves 
+- Kirloskar Pneumatic 
+- KSB 
+- Quest Flow Control 
+- Rappid Valves 
+- L&T Valves 
+
+- Simplex Casting
+G. Electric Poer , Cable and Distribution
+- Marine Electrical 
+- Apar Industries 
+- Polycab 
+- KEI 
+- Siemens 
+- CG Power
+H. Cooling System 
+- Shree Refrigeration 
+- United Heat Transfer
+- Voltas
+- Thermax
+I. Hull & Structural Steel 
+- Krishna Defense 
+- SAIL
+- Tata Steel 
+- Jindal Steel
+- JSPL(Jind Steel and Poer)
+J. Piping, Tubes and Fitting 
+- Venus Pipes 
+- Maharstra Semless
+- Ratnamani Metal 
+- Apl Apollo tube 
+- Simplex Casting
+
+India’s shipbuilding value chain - who does what, in order
+==========================================================
+
+> Integrators (Yards): final assembly, hull blocks, outfitting, trials. Examples: MDL, Cochin Shipyard, GRSE, Goa Shipyard, L&T Defence.
+
+> Hull & Structural Steel: marine plates, sections, bulb flats, superstructure fab. Examples: SAIL, JSW, Tata Steel, Pennar, L&T Heavy Engg, Krishana Defence (bulb bars).
+
+> Propulsion & Powertrain: diesel/gas turbines, gearboxes, shafts, CPP/FPP propellers.
+Examples: BHEL, Kirloskar Oil Engines, Siemens India, ABB India, CG Power.
+
+> Electrical Power & Distribution: alternators, switchgear, power mgmt, motors, cabling. Examples: BHEL; L&T E&A; Siemens; ABB; CG Power; RR Kabel; KEI; Polycab; Finolex.
+
+> Sensors/Combat/EW (warship-heavy): radars, sonars, EO/IR, EW, SATCOM, secure radios, CMS.
+Examples: Data Patterns, Astra Microwave, Tata Advanced Systems, MTAR, Paras Defence.
+
+> Outfitting & Safety:
+- HVAC & environmental control (chillers, AHUs, cold rooms)
+- Pumps/valves/fluids, piping/tubes/fittings
+- Deck machinery (winches, cranes)
+- Safety & life-saving
+Examples (select): Elecon, Kirloskar Brothers, Shree Refrigeration (Marine HVAC), Blue star 
+
+> Propulsors & Special Materials; Yard Services: propellers/shafting/bearings; composites/radomes/special alloys (e.g., Paras Defence, MIDHANI). 
+
+> Yard infra: dry docks, syncrolifts, cranes, MRO/repair (e.g., CSL repair, L&T, Adani ecosystem).

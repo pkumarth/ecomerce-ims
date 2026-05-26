@@ -1,0 +1,156 @@
+Key Metrics to Focus On
+--------------------------------------------
+Upstream (ONGC, OIL): Brent crude price sensitivity, Reserve Replacement Ratio (RRR).
+Downstream (IOCL, BPCL, HPCL): Gross Refining Margins (GRM), Marketing Margins, under-recoveries.
+Midstream/Retail (PLNG, GAIL): Pipeline capacity utilization, LNG spot prices.
+
+--
+=> Good quality =>(Antelopus Selan, Hind.Oil Explor), (Jindal Drilling,  Dolphin Offshore),  (Deep Industries , petronet lng ,Swan Energy, GAIL) ,  (Aegis Logistics, Aegis Vopak Term, Asian Energy
+
+comparative SWOT analysis for the Resource Exploration Services Alphageo (India) and Aakash Explor. 
+comparative SWOT analysis for Oil & Gas Exploration & Production comapny  O N G C,Oil India, Antelopus Selan,Hind.Oil Explor. ,Prabha Energy
+
+
+comparative SWOT analysis for the Drilling & Offshore Services  (Jindal Drilling, Aban Offshore, Dolphin Offshore,Duke Offshore,Deep Industries))?
+comparative SWOT analysis for the  Infrastructure & Logistics Services  (Aegis Logistics, Aegis Vopak Term, Asian Energye,Ganesh Benzopl.,Indifra Ltd, Aakash Explor))?
+comparative SWOT analysis for the Refining & Marketing giants (IOCL, BPCL, HPCL,Mangalore Refinery,Chennai Petroleum, Panama Petrochem))?
+--
+
+comparative SWOT analysis for the Gas Transmission & Infrastructure GAIL (India),Petronet LNG, Guj.St.Petronet (GSPL)
+comparative SWOT analysis for Natural Gas & City Gas Distribution  (Gujarat Gas,IRM Energy,IGL, MGL, Adani Total, confidence petroleum) 
+comparative SWOT analysis forIndustrial Equipment & Miscellaneous (DHP India,Oil Country (OCTL),IGL, Anmol India / Reetech Intl, Rajasthan Securities) 
+
+Group 1: Upstream (Exploration & Production)
+--------------------------------------------
+These companies focus on the primary extraction of crude oil, natural gas, and coal. 
+
+Subgroup: Oil & Gas E&P
+O N G C: India's largest government-owned explorer.
+Oil India: Government explorer focused on North-East India.
+Antelopus Selan: Private sector E&P player focused on onshore and offshore hydrocarbon basins.
+Hind.Oil Explor. (HOEC): Independent private sector explorer.
+Prabha Energy: Specialized in Coal Bed Methane (CBM) and conventional gas.
+
+Subgroup: Solid Fuels & Mining
+Coal India: The world's largest coal producer.
+Bharat Coking (BCCL): Subsidiary of Coal India, specializes in coking coal.
+Foundry Fuel: Engaged in the manufacture of metallurgical coke.
+Sandur Manganese: Primarily mines manganese and iron ore, though listed in some energy indices.
+
+Subgroup: Resource Exploration Services
+Alphageo (India): Provides seismic data acquisition services for oil/gas exploration.
+Aakash Explor.: Provides oilfield services and manpower. 
+
+
+Group 2: Downstream (Refining & Marketing)
+--------------------------------------------
+These companies process crude oil into fuels and distribute them to consumers.
+
+Subgroup: Integrated OMCs (Oil Marketing Companies)
+I O C L: India's largest integrated oil company.
+B P C L: Major state-owned refining and retail entity.
+H P C L: State-owned refining and marketing giant.
+
+Subgroup: Standalone Refineries
+M R P L (Mangalore Refinery): Subsidiary of ONGC focused on crude refining.
+C P C L (Chennai Petroleum): Subsidiary of IOCL operating refineries in South India.
+
+Subgroup: Lubricants & Specialty Oils
+Castrol India: Market leader in automotive and industrial lubricants.
+Gulf Oil Lubric.: Global brand in high-performance lubricants.
+Veedol Corporat (Tide Water Oil): Historic lubricant manufacturer.
+Savita Oil Tech: Manufactures petroleum specialties like transformer oils and white oils.
+Gandhar Oil Ref.: Leading white oil manufacturer with personal care applications.
+Panama Petrochem: Manufactures petroleum specialty products.
+GP Petroleums: Formulates and markets industrial and automotive lubricants under the "IPOL" brand. 
+
+
+Group 3: Natural Gas & City Gas Distribution (CGD) 
+--------------------------------------------
+These companies focus on the transmission and retail distribution of natural gas (PNG/CNG).
+
+Subgroup: Gas Transmission & Infrastructure
+GAIL (India): India's flagship natural gas company.
+Petronet LNG: Major importer and regasifier of Liquefied Natural Gas.
+Guj.St.Petronet (GSPL): Natural gas transmission utility in Gujarat.
+
+Subgroup: City Gas Distribution (CGD)
+Adani Total Gas: Joint venture for city-wide gas supply.
+Indraprastha Gas (IGL): Sole gas distributor for the Delhi NCR region.
+Mahanagar Gas (MGL): Exclusive gas distributor for Mumbai.
+Gujarat Gas: India's largest CGD company by volume.
+IRM Energy: Rapidly growing CGD player across multiple states. 
+
+
+
+
+Group 4: Oilfield & Infrastructure Services
+--------------------------------------------
+These companies provide the technical support, equipment, and logistics for the energy sector.
+
+Subgroup: Drilling & Offshore Services
+Jindal Drilling: Offshore drilling and mud logging services.
+Aban Offshore: Major player in offshore drilling rigs.
+Dolphin Offshore: Marine construction and offshore support services.
+Duke Offshore: Marine and underwater technical services.
+Deep Industries: Offers gas compression and drilling rig services.
+
+Subgroup: Infrastructure & Logistics
+Aegis Logistics: Integrated oil, gas, and chemical logistics and storage.
+Aegis Vopak Term: Joint venture for industrial liquid storage terminals.
+Asian Energy: Specialized in seismic surveys and reservoir imaging.
+Ganesh Benzopl.: Provides liquid storage terminal facilities at ports.
+Indifra Ltd: Infrastructure management including gas pipeline laying.
+Aakash Explor.: Integrated oilfield services. 
+
+
+
+Group 5: Green Energy & Alternative Materials
+--------------------------------------------
+Companies transitioning or focused on sustainable energy solutions.
+
+Subgroup: Biofuels & Recycling
+Kotyark Indust.: Manufactures biodiesel and green energy solutions.
+Resgen: Produces pyrolysis oil from plastic waste.
+Greenhitech Ven.: Trades biofuels and manages ethanol production.
+
+Subgroup: Clean Infrastructure
+Energy InfrTrust (InvIT): Infrastructure Investment Trust for energy assets. 
+
+Group 6: Industrial Equipment & Miscellaneous
+--------------------------------------------
+DHP India: Manufactures LPG regulators and brass fittings.
+Oil Country (OCTL): Manufactures drill pipes and casing used in exploration.
+Reliance Industries: Grouped separately as a Diversified Conglomerate with massive interests across the entire value chain (E&P, Refining, Retail, Telecom).
+Anmol India / Reetech Intl: Primarily engaged in coal trading and supply chain management.
+Rajasthan Securities: Formerly focused on gas, now transitioned into general trading and investments
+====================================================================================================================================================
+create a extensive table having following column 
+1. Company Name 
+2. Group It belong
+3. Subgroup it belong 
+4. Main Comoany business 
+5. What is strength in business
+6. What is weakness in business
+7. management quality and track record
+7. porter 5 forcess 
+create a extensive table having following column 
+1. Company Name 
+2. ROCE
+3. Debt to equity ratio
+4. Asset turn over ratio
+5. Ebita margin
+6. sales growth (10Y/5Y/3y/QoQ)
+7. eps growth (10Y/5Y/3y/QoQ)
+
+
+
+====================================================================================================================================================
+"Act as an expert Indian equity research analyst focusing on the energy sector. Please provide a comprehensive analysis of [Insert Stock Name/Ticker, e.g., ONGC/RELIANCE] listed on the NSE.
+Analyze the company based on the following pillars:
+Business Model & Operational Performance: Is it upstream (E&P), midstream, or downstream (refining/marketing)? Analyze recent production volumes, refining margins (GRMs), and asset utilization rates.
+Financial Health (Last 3 Years): Review Revenue Growth, PAT, Debt-to-Equity ratio, and Return on Equity (ROE). Highlight any red flags in cash flow.
+Valuation & Peer Comparison: Compare its P/E, P/B, and EV/EBITDA ratios with competitors (e.g., IOCL, BPCL, HPCL).
+Key Tailwinds & Headwinds (Indian Context): Analyze the impact of domestic gas pricing policies, subsidy burdens, import duties, and global crude oil price fluctuations ($BRENT).
+Recent News & Management Guidance: Summarize major developments from the last earnings call and recent corporate actions.
+Based on this, provide a 12-month outlook with a SWOT analysis and a suggested investment stance (Accumulate/Reduce/Hold)."

@@ -1,0 +1,30 @@
+Stock Name,Sector,Value (Cr.),Weightage (%),1M HLD Chg
+Adani Enterprises Ltd,Energy,24.80,9.38%,-10.05%
+Adani Green Energy Ltd,Utilities,23.83,9.01%,-17.73%
+Piramal Finance Ltd,Financial Services,22.95,8.68%,0.00%
+HFCL Ltd,Technology,21.85,8.26%,--
+Pb Fintech Limited 26/05/2026,Financial Services,20.82,7.87%,--
+Aurobindo Pharma Ltd,Healthcare,15.51,5.86%,0.00%
+Aurobindo Pharma Limited 26/05/2026,Healthcare,-15.21,5.75%,--
+Capri Global Capital Ltd,Financial Services,14.75,5.58%,90.17%
+Nippon Life India Asset Management Ltd Ordinary Shares,Financial Services,13.38,5.06%,--
+Reliance Industries Limited 26/05/2026,Energy,13.20,4.99%,--
+Kotak Mahindra Bank Limited 26/05/2026,Financial Services,12.43,4.70%,--
+ICICI Prudential Life Insurance Co Ltd,Financial Services,11.90,4.50%,0.00%
+Hdfc Life Insurance Co Ltd 26/05/2026,Financial Services,10.32,3.90%,--
+Blackbuck Ltd,Technology,9.75,3.69%,0.00%
+Kotak Mahindra Bank Ltd,Financial Services,9.67,3.66%,0.00%
+HDFC Life Insurance Co Ltd,Financial Services,9.36,3.54%,0.00%
+Icici Bank Limited 26/05/2026,Financial Services,8.45,3.20%,--
+India (Republic of),Sovereign / Govt,7.94,3.00%,33.33%
+Black Box Ltd,Technology,7.92,2.99%,--
+Tbill,Cash / Liquid Buffers,5.99,2.27%,-40.00%
+Viyash Scientific Ltd,Healthcare,4.46,1.69%,0.00%
+Bharat Heavy Electricals Ltd 26/05/2026,Industrials,4.00,1.51%,--
+Safari Industries (India) Ltd,Consumer Cyclical,2.66,1.01%,1725.61%
+Day Tbill,Cash / Liquid Buffers,1.98,0.75%,--
+Zydus Wellness Ltd,Completely Exited,0.00,0.00%,-100.00%
+Colgate-Palmolive (India) Ltd,Completely Exited,0.00,0.00%,-100.00%
+Dabur India Ltd,Completely Exited,0.00,0.00%,-100.00%
+HDFC Asset Management Co Ltd,Completely Exited,0.00,0.00%,-100.00%
+Adani Energy Solutions Ltd,Completely Exited,0.00,0.00%,-100.00%

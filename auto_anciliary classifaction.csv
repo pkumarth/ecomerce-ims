@@ -1,0 +1,93 @@
+#,Company Name,Primary Classification,Key Products
+3,Bharat Forge,1. Engine Components,"Crankshafts, front axle beams, forging"
+12,Tenneco Clean,1. Engine Components,Emission control (Exhaust systems)
+16,Craftsman Auto,1. Engine Components,Cylinder blocks and heads machining
+18,Shriram Pistons,1. Engine Components,"Pistons, rings, and engine pins"
+21,Sansera Enginee.,1. Engine Components,"Connecting rods, rocker arms"
+37,Sharda Motor,1. Engine Components,"Exhaust systems, catalytic converters"
+47,Federal-Mogul Go,1. Engine Components,Pistons and engine rings
+60,Rico Auto Inds,1. Engine Components,"Oil pumps, cylinder blocks"
+61,Precision Camshf,1. Engine Components,Camshafts (Engine timing)
+64,Alicon Cast.,1. Engine Components,"Cylinder heads, intake manifolds"
+72,IST Ltd,1. Engine Components,"Carburetor parts, fuel system parts"
+74,OBSC Perfection,1. Engine Components,Precision machined engine parts
+78,Menon Bearings,1. Engine Components,Engine bearings and bushes
+84,Menon Pistons,1. Engine Components,Pistons for Diesel/Gaso Engines
+85,Bimetal Bearings,1. Engine Components,Engine bearings and thrust washers
+91,IP Rings,1. Engine Components,Piston rings and orbital tools
+5,Schaeffler India,2. Drive Trans. & Steering,"Engine/Transmission bearings, clutches"
+7,Sona BLW Precis.,2. Drive Trans. & Steering,"Differential gears, EV traction motors"
+25,Ramkrishna Forg.,2. Drive Trans. & Steering,"Front axle components, crown wheels"
+32,Suprajit Engg.,2. Drive Trans. & Steering,Mechanical control cables
+33,L G Balakrishnan,2. Drive Trans. & Steering,Transmission chains and sprockets
+38,Rolex Rings,2. Drive Trans. & Steering,"Bearing rings, transmission parts"
+39,JTEKT India,2. Drive Trans. & Steering,Steering systems and columns
+40,Steel Str. Wheel,2. Drive Trans. & Steering,Steel and alloy wheel rims
+41,Carraro India,2. Drive Trans. & Steering,Transmission systems for Agri/CV
+44,NRB Bearings,2. Drive Trans. & Steering,Needle and cylindrical roller bearings
+45,Automotive Axles,2. Drive Trans. & Steering,"Drive axles, non-drive axles"
+46,Wheels India,2. Drive Trans. & Steering,"Steel, alloy, and wire wheels"
+48,M M Forgings,2. Drive Trans. & Steering,"Axle beams, steering knuckles"
+49,Divgi Torq,2. Drive Trans. & Steering,"Transfer cases, torque couplers"
+50,Uniparts India,2. Drive Trans. & Steering,3-point linkage systems (Off-highway)
+52,Rane (Madras),2. Drive Trans. & Steering,Steering and suspension linkage
+53,GNA Axles,2. Drive Trans. & Steering,"Rear axle shafts, spindles"
+59,RACL Geartech,2. Drive Trans. & Steering,Transmission gears and shafts
+62,Kross Ltd,2. Drive Trans. & Steering,Trailer axles and suspension parts
+63,The Hi-Tech Gear,2. Drive Trans. & Steering,Transmission components
+67,Sar Auto Prod.,2. Drive Trans. & Steering,"Gears, shafts, and splines"
+75,Z F Steering,2. Drive Trans. & Steering,Power steering gears
+77,Enkei Wheels,2. Drive Trans. & Steering,Aluminum alloy wheels
+81,Emmforce Auto.,2. Drive Trans. & Steering,Drivetrain parts (Differentials)
+86,Remsons Ind,2. Drive Trans. & Steering,Control cables and gear shifters
+87,Talbros Engg.,2. Drive Trans. & Steering,Rear axle shafts
+88,G G Automotive,2. Drive Trans. & Steering,Railway and industrial gears
+89,Bharat Gears,2. Drive Trans. & Steering,Transmission gears and differentials
+8,Endurance Tech.,3. Suspension & Braking,"Shock absorbers, disc brakes, castings"
+9,ZF Commercial,3. Suspension & Braking,"Air brakes, ABS for CVs, actuators"
+19,Gabriel India,3. Suspension & Braking,Front forks and shock absorbers
+27,ASK Automotive,3. Suspension & Braking,Brake shoes and linings (2W focus)
+36,Jamna Auto Inds.,3. Suspension & Braking,Leaf and parabolic springs for CVs
+42,Sundaram Clayton,3. Suspension & Braking,Aluminum die-castings for braking
+55,Frontier Springs,3. Suspension & Braking,"Coil springs, leaf springs"
+79,Hind.Composites,3. Suspension & Braking,Brake linings and clutch facings
+2,Bosch,4. Electrical & Electronic,"Fuel injection (Engine), Sensors, ABS"
+4,Uno Minda,4. Electrical & Electronic,"Lighting, switches, alloy wheels, acoustics"
+11,Motherson Wiring,4. Electrical & Electronic,Wiring harnesses
+23,Minda Corp,4. Electrical & Electronic,"Mechatronics, lock sets, wiring"
+24,Lumax Auto Tech.,lighting,"Integrated lighting, gear shifters"
+28,Varroc Engineer,lighting,"Exterior lighting, polymer parts"
+29,Sedemac Mechatro,4. Electrical & Electronic,"ECUs, start-stop controllers"
+30,Pricol Ltd,4. Electrical & Electronic,"Dashboard instruments, sensors"
+31,Fiem Industries,lighting,"Headlamps, signaling lamps (2W)"
+35,Lumax Industries,lighting,Automotive lighting (PV focus)
+58,India Nipp.Elec.,4. Electrical & Electronic,"Ignition systems, regulators"
+68,Igarashi Motors,4. Electrical & Electronic,DC motors for actuators
+82,Maxvolt Energy,4. Electrical & Electronic,Lithium-ion battery packs
+83,RNIT AI Solution,4. Electrical & Electronic,Telematics and software solutions
+10,Exide Inds.,Battery,Lead-acid and Lithium-ion batteries
+22,Amara Raja Ener.,Battery,Automotive batteries (Amaron)
+1,Samvardhana Motherson,"5. Body, Chassis & Structural","Exterior mirrors, bumpers, cockpit modules"
+6,Tube Investments,"5. Body, Chassis & Structural","Precision tubes, chassis frames, EV 3W"
+13,Asahi India Glas,"5. Body, Chassis & Structural",Toughened & laminated safety glass
+14,Belrise Industri,"5. Body, Chassis & Structural","Sheet metal, chassis, exhaust"
+15,CIE Automotive,"5. Body, Chassis & Structural","Forgings, castings, magnetic products"
+20,JBM Auto,"5. Body, Chassis & Structural","Sheet metal parts, EV bus manufacturing"
+34,SJS Enterprises,"5. Body, Chassis & Structural","Aesthetics, decals, 3D dials"
+43,Sandhar Tech,"5. Body, Chassis & Structural","Lock sets, door handles, hinges"
+56,NDR Auto Compon.,"5. Body, Chassis & Structural",Seating frames and trims
+65,Bharat Seats,"5. Body, Chassis & Structural",Complete seating systems
+66,Auto.Corp.of Goa,"5. Body, Chassis & Structural",Bus body building and press parts
+69,Jay Bharat Maru.,"5. Body, Chassis & Structural","Sheet metal, exhaust systems"
+70,Saint-Gob. Sekur,"5. Body, Chassis & Structural",Automotive safety glass
+73,Munjal Auto Inds,"5. Body, Chassis & Structural","Exhaust systems, steel wheel rims"
+76,Automotive Stamp,"5. Body, Chassis & Structural",Sheet metal stampings and assemblies
+90,Gallard Steel,"5. Body, Chassis & Structural",Structural steel for frames
+17,Sundram Fasten.,6. Others & Miscellaneous,"High-tensile fasteners, radiator caps"
+26,Banco Products,6. Others & Miscellaneous,"Engine cooling (Radiators), Gaskets"
+51,Rajratan Global,6. Others & Miscellaneous,Tire bead wire
+54,Studds Accessor.,6. Others & Miscellaneous,Safety accessories (Helmets)
+57,Talbros Auto.,6. Others & Miscellaneous,"Gaskets, heat shields, forgings"
+71,Sterling Tools,6. Others & Miscellaneous,Special fasteners and cold forged parts
+80,Pradeep Metals,6. Others & Miscellaneous,Closed die steel forgings
+,,,

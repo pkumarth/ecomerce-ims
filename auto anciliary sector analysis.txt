@@ -1,0 +1,235 @@
+Classify the following auto ancilliary company into different aunto anciliiaru sub segment  like ligthing , body chahsis etc  subgroup 
+1. Powertrain & Engine Components
+-------------
+Focus: Pistons, Rings, Valves, Camshafts, Gears, and Transmission parts.
+2. Bosch (Fuel Injection/Electronic Control)
+21. Sansera Enginee. (Connecting Rods,Precision Forged Components)
+
+12. Tenneco Clean (Emission Systems)
+
+
+18. Shriram Pistons
+84. Menon Pistons(CV/Tractor segment.)
+47. Federal-Mogul Go (Pistons/Rings)
+91. IP Rings( EV gear segment, differential gear)
+
+26. Banco Products (Radiators/Cooling)
+57. Talbros Auto. (Gaskets and cooling) 
+
+49. Divgi Torq (Transmission/Transfer Case)
+59. RACL Geartech (Transmission Gears)
+63. The Hi-Tech Gear
+89. Bharat Gears
+61. Precision Camshf
+
+
+
+
+2. Chassis, Forgings & Castings
+-------------
+Focus: Structural metal parts, Forged components, Axles, and Suspension housing.
+6. Tube Investments (Precision Tubes/Chassis)
+16. Craftsman Auto (Precision Machining) 
+17. PREMIUM PLAST LTD. -- ignore 
+
+80. Pradeep Metals
+3. Bharat Forge (Heavy Forgings)
+15. CIE Automotive (Gears/Forgings)
+25. Ramkrishna Forg.
+48. M M Forgings
+38. Rolex Rings (Forged Rings)
+4. AMIC FORGING LTD. 
+60. Rico Auto Inds (Aluminum Castings)
+64. Alicon Cast. (Aluminum Castings and EV)
+
+87. Talbros Engg. (Axle Shafts) and Banco Products (India) 
+39. Automotive Axles Ltd
+53. GNA Axles
+81. Emmforce Auto.
+
+50. Uniparts India(OHV)
+62. Kross Ltd(Commercial)
+
+
+
+3. Electricals, Electronics & EV Solutions
+-------------
+Focus: Wiring harnesses, Sensors, Motors, Controllers, and Instrument clusters.
+7. Sona BLW Precis. (EV Drivetrains/Motors)
+11. Motherson Wiring
+23. Minda Corp (Security Systems/Electronics)
+24. Sandhar Technologies Ltd
+
+25. SUNDARAM BRAKE
+ASK Automotive 
+29. Sedemac Mechatro (Control Units,sensor fusion and mechatronics)
+30. Pricol Ltd (Instrument Clusters, sensor fusion and mechatronics)
+71. Sterling Tools (Fasteners + EV Motor Controllers)
+68. Igarashi Motors (DC Motors)
+83. RNIT AI Solution(Fleet & EV Software.)
+
+4. Batteries & Energy Storage
+-------------
+Exide Inds.
+Amara Raja Ener.
+Maxvolt Energy
+Kabra Extrusion Technik
+
+5. Lighting & Vision Systems
+-------------
+Uno Minda (Dominant in Lighting/Horns)
+Varroc Engineer
+Fiem Industries
+Lumax Industries
+Subros Limited
+6. Interior, Exterior & Body
+-------------
+Focus: Seating, Glass, Mirror, Locking systems, and Sheet metal.
+
+SJS Enterprises (Aesthetics/Decals)
+Samvardh. Mothe. (Mirrors/Interiors)
+Sandhar Tech (Locks/Mirrors) 
+Remsons Ind (Control Cables)
+
+Asahi India Glas
+Saint-Gob. Sekur (Glass)
+
+JBM Auto (Sheet Metal/Buses)
+
+Sharda Motor (Exhaust/Seats)
+NDR Auto Compon. (Seats)
+Bharat Seats
+
+Jay Bharat Maru. (Sheet Metal)
+Automotive Stamp (Sheet Metal)
+Munjal Auto Inds (Exhaust/Sheet Metal)
+
+7. Suspension, Braking & Safety
+-------------
+Endurance Tech. (Suspension/Brakes)
+ZF Commercial (Braking/Steering)
+Gabriel India (Shock Absorbers)
+ASK Automotive (Brake Shoes/Pads)
+Jamna Auto Inds. (Leaf Springs)
+Frontier Springs
+Hind. Composites (Friction Materials)
+
+8. Bearings
+-------------
+Schaeffler India
+NRB Bearings
+Menon Bearings
+Bimetal Bearings
+
+9. Steering & Mechanical Assemblies
+-------------
+Suprajit Engg. (Control Cables)
+L G Balakrishnan (Drive Chains)
+JTEKT India (Steering Systems)
+Carraro India (Transmission/Axles)
+Rane (Madras) (Steering/Linkages)
+Z F Steering
+10. Wheels & Tires
+-------------
+Steel Str. Wheel
+Wheels India
+Rajratan Global (Tire Bead Wire)
+Enkei Wheels
+11. Others & Niche Manufacturing
+-------------
+Belrise Industri (Diversified metal)
+Sundram Fasten. (Fasteners/Hot Forged)
+Sundaram Clayton (Aluminum Die Casting)
+Studds Accessor. (Helmets/Accessories)
+Auto.Corp.of Goa (Bus Bodies)
+Sar Auto Prod. (Gears/Shafts)
+IST (Precision Parts)
+OBSC Perfection
+G G Automotive
+Gallard Steel
+
+10. Direct EV Player:
+---------------------
+1. Sona BLW Precis. (EV Drivetrains/Motors)
+2. Uno Minda and Minda Corp 
+4. Endurance Technologies Ltd(Maxwell Energy Systems)
+5. Maxvolt Energy
+6. Kabra Extrusion Technik
+7. Motherson Wiring
+6. Minda Corp (Security Systems/Electronics)
+9. Suprajit Engg. (Control Cables)
+10. Sandhar Technologies Ltd
+11. lumax 
+12. Fiem Industries
+13. Lumax Industries
+14. Varroc Engineer
+15. Subros Limited
+16. Asahi India Glas
+17. Samvardh. Mothe. (Mirrors/Interiors)
+18. Pricol Ltd (Instrument Clusters) 
+19. SJS Enterprises Ltd
+20. Schaeffler India , NRB Bearing ,Rolex Ring
+21. Bharat Forge (Heavy Forgings),Ramkrishna Forgings.
+22. Belrise Industri
+23. Tube Investments (Precision Tubes/Chassis)
+24.Sterling Tools (Fasteners + EV Motor Controllers)
+25. Rajratan Global (Tire Bead Wire)
+
+ 
+ 
+
+
+
+
+
+===============Quality COmpany in auto anaciliary ================
+
+
+
+
+Rolex Ring:
+----------
+
+=> can u compare how much revenue percentage of above company comes from lighting segment .  Compare ROCE,Asset turn , debt-to-equity ratios,sales growth ,ebita margin ,eps growth , r&d expenses to sales, capex plan
+
+1. compare and contrast  bearning business vertical of rolex ring with Schaeffler India Ltd,SKF (In-house), Timken, FAG ,  NRB Bearings Ltd ,NBC Bearings ,Menon Bearings Ltd,ARB Bearings Limited
+2. compare and contrast  casting  business vertical of rolex ring with 	Bharat Forge,Ramkrishna Forgings,Sona BLW,Happy Forgings Ltd, Mahindra CIE,CIE Automotive India Ltd,Balu Forge Industries Ltd, EL Forge Ltd ,Ganga Forging Ltd ,Ahmednagar Forgings
+3. Casting Company in india compare and contrast: PTC, Electrosteel, and Jayaswal Neco use casting (molten metal in molds).
+
+=> 
+3. a detailed peer comparison for auto ancilliary  specific sub-segment EV Solutions and EV motors in india and global 
+3. a detailed peer comparison for auto ancilliary  specific sub-segment lighting  in india and global 
+3. a detailed peer comparison for auto ancilliary  specific sub-segment electric and electronics component  in india and global 
+
+Analyse business modal all the company given below on following point 
+a. Primary Sub-Sector: Categorize into Auto Anciliary Subsector in which it operates
+b. Nature of Business: Is it a Global Tier-1 Supplier, a Replacement Market (Aftermarket) play, or an Original Equipment Manufacturer (OEM) dependent company?
+c. Product Mix: What percentage of revenue comes from 2W, PV (Passenger Vehicles), and CV (Commercial Vehicles) or railways or defense or industrial? Saleses growth , ebita margin and eps growth in each product sub segment. Name the compettior in each product segment of the company
+d. What is  its geographical revenue contribution . list the geography and their contribution in revenue
+e. ev segment contribution and non ev segment contribution in revenue
+1. Sona BLW Precis. (EV Drivetrains/Motors)
+2. Uno Minda and Minda Corp 
+4. Endurance Technologies Ltd(Maxwell Energy Systems)
+5. Maxvolt Energy
+6. Kabra Extrusion Technik
+7. Motherson Wiring
+6. Minda Corp (Security Systems/Electronics)
+9. Suprajit Engg. (Control Cables)
+10. Sandhar Technologies Ltd
+11. lumax 
+12. Fiem Industries
+13. Lumax Industries
+14. Varroc Engineer
+15. Subros Limited
+16. Asahi India Glas
+17. Samvardh. Mothe. (Mirrors/Interiors)
+18. Pricol Ltd (Instrument Clusters) 
+19. SJS Enterprises Ltd
+20. Schaeffler India , NRB Bearing ,Rolex Ring
+21. Bharat Forge (Heavy Forgings)
+22. Belrise Industri
+23. Tube Investments (Precision Tubes/Chassis)
+24.Sterling Tools (Fasteners + EV Motor Controllers)
+25. Rajratan Global (Tire Bead Wire)
+
+Analysis date should be 22 april 2026

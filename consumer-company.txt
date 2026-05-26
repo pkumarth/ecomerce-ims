@@ -1,0 +1,160 @@
+Stock Name,Sector,Value (Cr.),Weightage (%)
+Bharti Airtel Ltd,Communication Services,732.72,6.41%
+Eternal Ltd,Consumer Cyclical,712.05,6.23%
+Mahindra & Mahindra Ltd,Consumer Cyclical,679.80,5.95%
+Maruti Suzuki India Ltd,Consumer Cyclical,643.89,5.63%
+ITC Ltd,Consumer Defensive,490.86,4.30%
+Titan Co Ltd,Consumer Cyclical,485.80,4.25%
+Trent Ltd,Consumer Cyclical,450.65,3.94%
+Britannia Industries Ltd,Consumer Defensive,362.35,3.17%
+Hindustan Unilever Ltd,Consumer Defensive,343.41,3.01%
+Varun Beverages Ltd,Consumer Defensive,294.82,2.58%
+InterGlobe Aviation Ltd,Industrials,293.38,2.57%
+Godrej Consumer Products Ltd,Consumer Defensive,209.38,1.83%
+Avenue Supermarts Ltd,Consumer Defensive,209.23,1.83%
+Asian Paints Ltd,Basic Materials,204.36,1.79%
+Eicher Motors Ltd,Consumer Cyclical,161.82,1.42%
+TVS Motor Co Ltd,Consumer Cyclical,157.83,1.38%
+LG Electronics India Ltd,Technology,152.98,1.34%
+Vishal Mega Mart Ltd,Consumer Cyclical,151.95,1.33%
+Jubilant Foodworks Ltd,Consumer Cyclical,150.07,1.31%
+Crompton Greaves Consumer Electricals Ltd,Consumer Cyclical,147.77,1.29%
+Bajaj Auto Ltd,Consumer Cyclical,141.61,1.24%
+FSN E-Commerce Ventures Ltd,Consumer Cyclical,141.36,1.24%
+United Breweries Ltd,Consumer Defensive,130.03,1.14%
+Honasa Consumer Ltd,Consumer Defensive,119.90,1.05%
+Indian Hotels Co Ltd,Consumer Cyclical,118.82,1.04%
+United Spirits Ltd,Consumer Defensive,111.89,0.98%
+Apollo Hospitals Enterprise Ltd,Healthcare,103.87,0.91%
+Nestle India Ltd,Consumer Defensive,99.20,0.87%
+HDFC Bank Ltd,Financial Services,98.31,0.86%
+International Gemological Institute Ltd,Basic Materials,97.93,0.86%
+Pidilite Industries Ltd,Basic Materials,96.52,0.84%
+Westlife Foodworld Ltd,Consumer Cyclical,93.44,0.82%
+Leela Palaces Hotels and Resorts Ltd,Consumer Cyclical,87.38,0.76%
+Campus Activewear Ltd,Consumer Cyclical,84.70,0.74%
+Marico Ltd,Consumer Defensive,81.32,0.71%
+Bajaj Finance Ltd,Financial Services,77.77,0.68%
+Century Plyboards (India) Ltd,Basic Materials,77.73,0.68%
+Triparty Repo,Cash / Liquid Buffers,76.24,0.67%
+Voltas Ltd,Consumer Cyclical,71.42,0.63%
+Ceat Ltd,Consumer Cyclical,70.03,0.61%
+Zydus Wellness Ltd,Consumer Defensive,69.10,0.60%
+Aditya Infotech Ltd,Industrials,67.31,0.59%
+Page Industries Ltd,Consumer Cyclical,62.84,0.55%
+Tata Consumer Products Ltd,Consumer Defensive,61.12,0.53%
+Whirlpool of India Ltd,Consumer Cyclical,59.95,0.52%
+NTPC Ltd,Utilities,58.71,0.51%
+V-Guard Industries Ltd,Industrials,58.53,0.51%
+Lenskart Solutions Ltd,Healthcare,57.56,0.50%
+AWL Agri Business Ltd,Consumer Defensive,56.40,0.49%
+Havells India Ltd,Industrials,54.25,0.47%
+Radico Khaitan Ltd,Consumer Defensive,53.24,0.47%
+Sapphire Foods India Ltd,Consumer Cyclical,52.62,0.46%
+Safari Industries (India) Ltd,Consumer Cyclical,50.85,0.44%
+ICICI Bank Ltd,Financial Services,49.90,0.44%
+Samvardhana Motherson International Ltd,Consumer Cyclical,48.94,0.43%
+Colgate-Palmolive (India) Ltd,Consumer Defensive,48.60,0.43%
+Kalyan Jewellers India Ltd,Consumer Cyclical,48.49,0.42%
+Bluestone Jewellery And Lifestyle Ltd,Consumer Cyclical,47.51,0.42%
+Eureka Forbes Ltd,Consumer Cyclical,47.25,0.41%
+Le Travenues Technology Ltd,Consumer Cyclical,45.12,0.39%
+Wakefit Innovations Ltd,Consumer Cyclical,45.05,0.39%
+PVR INOX Ltd,Communication Services,45.04,0.39%
+BSE Ltd,Financial Services,44.96,0.39%
+Vijaya Diagnostic Centre Ltd,Healthcare,44.87,0.39%
+Vedant Fashions Ltd,Consumer Cyclical,43.88,0.38%
+PB Fintech Ltd,Financial Services,42.12,0.37%
+R R Kabel Ltd,Industrials,36.47,0.32%
+Greenply Industries Ltd,Basic Materials,35.78,0.31%
+Rainbow Childrens Medicare Ltd,Healthcare,34.34,0.30%
+Swiggy Ltd,Consumer Cyclical,34.27,0.30%
+Arvind Fashions Ltd,Consumer Cyclical,33.79,0.30%
+Max Financial Services Ltd,Financial Services,33.78,0.30%
+Kansai Nerolac Paints Ltd,Basic Materials,33.73,0.30%
+Cholamandalam Financial Holdings Ltd,Financial Services,33.64,0.29%
+Cash Margin - Derivatives,Cash / Liquid Buffers,31.43,0.28%
+PNB Housing Finance Ltd,Financial Services,31.37,0.27%
+KEI Industries Ltd,Industrials,30.60,0.27%
+Electronics Mart India Ltd,Consumer Cyclical,27.64,0.24%
+Berger Paints India Ltd,Basic Materials,27.10,0.24%
+Dabur India Ltd,Consumer Defensive,26.75,0.23%
+Info Edge (India) Ltd,Communication Services,25.78,0.23%
+Redtape Ltd,Consumer Cyclical,25.75,0.23%
+Orkla India Ltd,Consumer Defensive,25.31,0.22%
+Bata India Ltd,Consumer Cyclical,24.88,0.22%
+Angel One Ltd Ordinary Shares,Financial Services,24.70,0.22%
+Jyothy Labs Ltd,Consumer Defensive,23.30,0.20%
+EIH Ltd,Consumer Cyclical,22.33,0.20%
+Mrs Bectors Food Specialities Ltd Ordinary Shares,Consumer Defensive,21.98,0.19%
+One97 Communications Ltd,Technology,19.18,0.17%
+Sanofi Consumer Healthcare India Ltd,Healthcare,16.31,0.14%
+Sobha Ltd,Real Estate,14.97,0.13%
+La Opala RG Ltd,Consumer Cyclical,14.93,0.13%
+Prince Pipes And Fittings Ltd,Industrials,14.73,0.13%
+Oberoi Realty Ltd,Real Estate,14.58,0.13%
+Emami Ltd,Consumer Defensive,12.80,0.11%
+Tata Motors Ltd,Consumer Cyclical,12.71,0.11%
+Travel Food Services Ltd,Consumer Cyclical,11.28,0.10%
+Go Fashion (India) Ltd,Consumer Cyclical,11.20,0.10%
+Tata Motors Passenger Vehicles Ltd,Consumer Cyclical,10.59,0.09%
+Orient Electric Ltd Ordinary Shares,Consumer Cyclical,10.51,0.09%
+Blue Star Ltd,Industrials,9.21,0.08%
+Relaxo Footwears Ltd,Consumer Cyclical,9.17,0.08%
+SAMHI Hotels Ltd,Consumer Cyclical,8.78,0.08%
+Devyani International Ltd,Consumer Cyclical,8.71,0.08%
+Bajaj Electricals Ltd,Consumer Cyclical,8.04,0.07%
+FDC Ltd,Healthcare,7.81,0.07%
+Somany Ceramics Ltd,Industrials,7.66,0.07%
+Procter & Gamble Health Ltd,Healthcare,6.86,0.06%
+Shoppers Stop Ltd,Consumer Cyclical,6.61,0.06%
+Symphony Ltd,Consumer Cyclical,5.64,0.05%
+Gufic Biosciences Ltd,Healthcare,3.71,0.03%
+Net Current Assets,Cash / Liquid Buffers,3.65,0.03%
+Aditya Birla Lifestyle Brands Ltd,Consumer Cyclical,3.47,0.03%
+Kwality Walls India Ltd,Consumer Defensive,3.21,0.03%
+Sai Silks (Kalamandir) Ltd,Consumer Cyclical,2.58,0.02%
+
+
+-----------------------------------------------------
+InterGlobe Aviation Ltd
+Apollo Hospitals Enterprise Ltd
+
+Varun Beverages Ltd
+United Breweries Ltd
+United Spirits Ltd
+
+Mahindra & Mahindra Ltd
+Eicher Motors Ltd
+TVS Motor Co Ltd
+
+Lenskart Solutions Ltd
+Eternal Ltd 
+Honasa Consumer Ltd
+FSN E-Commerce Ventures Ltd
+PB Fintech Ltd
+
+International Gemological Institute Ltd
+Titan Co Ltd
+Kalyan Jewellers India Ltd,
+Trent Ltd
+Avenue Supermarts Ltd
+Safari Industries (India) Ltd
+Vishal Mega Mart Ltd
+
+Asian Paints Ltd
+Bajaj Finance Ltd
+Cholamandalam Financial Holdings Ltd
+Eureka Forbes Ltd
+
+what will earning rate of four company in 10 year
+International Gemological Institute Ltd
+Titan Co Ltd
+Kalyan Jewellers India Ltd,
+Trent Ltd
+Avenue Supermarts Ltd
+Safari Industries (India) Ltd
+Vishal Mega Mart Ltd
+
+create table for all company regarding earming rate in 10 year . 
+Also one column should be reason. compute based on date 25-may 2026
